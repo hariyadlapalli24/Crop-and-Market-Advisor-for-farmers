@@ -1,4 +1,4 @@
-# 🌾 Crop Mitra – AI-Powered Crop & Market Advisor for Farmers
+# 🌾 Crop & Market Advisor for Farmers using Telegram bot
 ---
 
 ## 📌 Project Overview
@@ -228,33 +228,6 @@ TELEGRAM_BOT_TOKEN=your_telegram_bot_token
 SUPABASE_URL=your_supabase_project_url
 SUPABASE_KEY=your_supabase_api_key
 ```
-
-
-
-## 📸 Project Screenshots
-
-Add your project screenshots to the `screenshots/` folder and update the image paths below.
-
-### Telegram Bot Interface
-
-
-
-### n8n Workflow Architecture
-
-
-
-### Farmer Interaction
-
-
-
-## 🎯 Project Objectives
-
-- Make agricultural information more accessible to farmers.
-- Provide AI-powered farming assistance.
-- Help farmers access weather and market information.
-- Simplify farmer interactions through Telegram.
-- Explore the practical applications of AI and workflow automation in agriculture.
-
 ## 🔮 Future Enhancements
 
 - Improve regional language support.
@@ -264,10 +237,6 @@ Add your project screenshots to the `screenshots/` folder and update the image p
 - Expand market price coverage.
 - Introduce voice-based farmer interactions.
 - Improve database reliability and scalability.
-
-## 👥 Team Members
-
-Add your project team members here.
 
 ## 🎓 Project & Training
 
@@ -283,6 +252,4 @@ We sincerely thank Innomatics Research Labs, Malla Reddy University, and our men
 
 Crop Mitra demonstrates how Generative AI, workflow automation, APIs, and database technologies can be combined to develop practical agricultural solutions.
 
-**Making farming information accessible, one conversation at a time! 🌾**
 
-If you find this project interesting, consider giving this repository a ⭐.
